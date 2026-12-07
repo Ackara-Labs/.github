@@ -9,4 +9,4 @@ A small, independent studio that handcrafts elegant, useful apps. Fewer of them,
 
 - **Reavili**: a visual dining companion that turns the dish names on a menu into real photos of the dish. Coming soon.
 
-<sub>Ackara Labs LLC · Made with care in Arizona</sub>
+<sub>Ackara Labs LLC · Made with care</sub>
